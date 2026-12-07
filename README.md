@@ -14,7 +14,15 @@ Outa for Mac is the companion to Outa for iPhone. It doesn't record outings. You
 
 ![Outings](media/outings.jpg)
 
-Each outing shows up as a photo, and the one from a year ago today comes first. Open an outing to see its photos, spots on the map and tags, or send it as a postcard to a friend who was there.
+Each outing shows up as a photo, and the one from a year ago today comes first.
+
+### Outing detail
+
+![An outing with its spots and photos](media/outing-detail.jpg)
+
+Open an outing to see how long it lasted, its notes and tags, the spots on a map and every photo as a polaroid. You can also send it as a postcard to a friend who was there.
+
+<img src="media/postcard.jpg" alt="Postcard of an outing" width="360">
 
 ### Slideshow
 
@@ -28,13 +36,25 @@ Plays full screen at a slow pace, with a title card before each outing. The cont
 
 Frame turns the Mac into a picture frame. The first photo it shows is always a memory. If a TV is connected, Frame plays there and you can keep using the Mac.
 
-### Also in the app
+### Atlas
 
-- **People**: your outings with each person, going back to the first one. There are no scores or rankings.
-- **Atlas**: every place you've been on one map, plus a tour that flies through your outings in order.
-- **Rewind**: a calendar of the days you spent outdoors in a year, and a card you can share.
+![Atlas](media/atlas.jpg)
 
-<!-- TODO: missing screenshots of Atlas, Rewind, People and the outing detail. -->
+Every place you've been on one map, with a photo where you took one and a line for each outing. The chips at the bottom jump to a city, and the fly-through goes through your outings in order.
+
+### Rewind
+
+![Rewind](media/rewind.jpg)
+
+A calendar of the days you spent outdoors in a year, with the longest outing and the busiest month. The year also becomes a card you can share.
+
+<img src="media/year-card.jpg" alt="Year card" width="360">
+
+### People
+
+![People](media/people.jpg)
+
+Everyone you've gone out with, each with your outings together going back to the first one. There are no scores or rankings.
 
 ## How it was built
 
