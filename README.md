@@ -71,15 +71,10 @@ Everyone you've gone out with, each with your outings together going back to the
 
 The package has three modules. The rule is that any logic that can be tested lives outside the UI.
 
-```
-OutaMac  (app: @main, menus, launch options)
-   │
-   ▼
-OutaUI   (SwiftUI: theme, components and screens)
-   │      Shell · Outings · Detail · Slideshow · Frame · Atlas · Rewind · People
-   ▼
-OutaCore (no UI: models, data and pure logic)
-          API · LibraryStore · DemoDataSource · Slideshow · Atlas · Rewind · Frame
+```mermaid
+flowchart TD
+    Mac["OutaMac<br/>app: @main, menus, launch options"] --> UI["OutaUI<br/>SwiftUI: theme, components and screens<br/>Shell · Outings · Detail · Slideshow · Frame · Atlas · Rewind · People"]
+    UI --> Core["OutaCore<br/>no UI: models, data and pure logic<br/>API · LibraryStore · DemoDataSource · Slideshow · Atlas · Rewind · Frame"]
 ```
 
 - **`OutaCore`** holds the domain models, the API client, the `LibraryStore` (`@Observable`, on the main actor) and the pure logic: Rewind statistics and heat map, the slideshow engine, Atlas geometry, Frame photo selection and the legibility math for text over photos.
